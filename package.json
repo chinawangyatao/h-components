@@ -1,0 +1,29 @@
+{
+  "name": "h-components",
+  "version": "2.0.0",
+  "private": "true",
+  "packageManager": "pnpm@9.0.0",
+  "description": "智旅前端组件库，开源版本。",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "turbo run build --filter=./packages/* && changeset publish"
+  },
+  "keywords": ["UI","vue"],
+  "author": "wangxucheng",
+  "license": "MIT",
+  "devDependencies": {
+    "@changesets/cli": "^2.26.2",
+    "turbo": "^1.13.3",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}

@@ -1,0 +1,1 @@
+"use strict";const s=Object.freeze(Object.defineProperty({__proto__:null},Symbol.toStringTag,{value:"Module"})),i=t=>{Object.entries(s).forEach(([l,e])=>{typeof e=="object"&&e!==null&&"install"in e?t.use(e):t.component(l,e)})},o={install:i};module.exports=o;
