@@ -1,0 +1,19 @@
+.el-table .cell {
+  min-height: 22px;
+  padding: 12px 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #1d2129;
+}
+
+.table-wrap {
+  border: 1px solid #e7e7e7;
+
+  td.el-table__cell {
+    border-bottom: 1px solid #e7e7e7;
+  }
+}
+.el-table .el-table__cell {
+  padding: 0;
+}

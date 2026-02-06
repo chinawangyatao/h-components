@@ -1,0 +1,15 @@
+.el-select-dropdown__item {
+  margin: 2px 8px;
+  border-radius: 3px;
+  height: 28px;
+  line-height: 28px;
+}
+
+.el-select-dropdown__item.is-hovering,
+.el-select-dropdown__item.is-selected {
+  background-color: var(--el-fill-color-light);
+
+  .operation {
+    display: block;
+  }
+}

@@ -1,22 +1,27 @@
+@use "./reset.scss" as *;
+@use "./el-table.scss" as *;
+@use "./el-card.scss" as *;
+@use "./el-date-editor.scss" as *;
+@use "./el-drawer.scss" as *;
+@use "./el-form.scss" as *;
+@use "./el-picker__popper.scss" as *;
+@use "./el-radio-checkbox.scss" as *;
+@use "./el-range-input.scss" as *;
+@use "./el-select.scss" as *;
+@use "./el-switch.scss" as *;
+@use "./el-tree.scss" as *;
+@use "./message-box.scss" as *;
+@use './variables' as *;
+@use "./message.scss" as *;
+
 // ============================================
 // @h-components/ui-pc 全局样式
 // ============================================
 
-// Element Plus 主题定制变量
-// 参考: https://element-plus.org/zh-CN/guide/theming.html
-$h-primary: #409eff;
-$h-success: #67c23a;
-$h-warning: #e6a23c;
-$h-danger: #f56c6c;
-$h-info: #909399;
 
 // 覆盖 Element Plus CSS 变量（按需调整）
 :root {
-  --el-color-primary: #{$h-primary};
-  --el-color-success: #{$h-success};
-  --el-color-warning: #{$h-warning};
-  --el-color-danger: #{$h-danger};
-  --el-color-info: #{$h-info};
+
 }
 
 // 组件库全局命名空间

@@ -1,0 +1,94 @@
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  // 公共类
+  $colors: (
+      'primary': (
+        'base': #165dff,
+      ),
+      'success': (
+        'base': #00b42a,
+      ),
+      'warning': (
+        'base': #ff7d00,
+      ),
+      'danger': (
+        'base': #f53f3f,
+      ),
+      'error': (
+        'base': #f53f3f,
+      ),
+      'info': (
+        'base': #4e5969,
+      )
+    ),
+  $font-size: (
+    'extra-large': 20px,
+    'large': 18px,
+    'medium': 16px,
+    'base': 14px,
+    'small': 13px,
+    'extra-small': 12px
+  ),
+
+  $font-family: (
+    '':
+      "'PingFang SC','微软雅黑', 'Helvetica Neue', Helvetica,  'Hiragino Sans GB', 'Microsoft YaHei',  Arial, sans-serif"
+  ),
+  $border-radius: ('base': 3px, 'small': 2px, 'round': 20px, 'circle': 100%),
+  //边框颜色
+  $border-color: ('': #e7e7e7),
+  // Box-shadow
+  $box-shadow: (
+      '': (
+        0 1px 10px rgba(0, 0, 0, 5%),
+        0 4px 5px rgba(0, 0, 0, 8%),
+        0 2px 4px -1px rgba(0, 0, 0, 12%),
+      ),
+      'light': (
+        0 3px 14px 2px rgba(0, 0, 0, 5%),
+        0 8px 10px 1px rgba(0, 0, 0, 6%),
+        0 5px 5px -3px rgba(0, 0, 0, 10%),
+      ),
+      'lighter': (
+        0 6px 30px 5px rgba(0, 0, 0, 5%),
+        0 16px 24px 2px rgba(0, 0, 0, 4%),
+        0 8px 10px -5px rgba(0, 0, 0, 8%),
+      ),
+      'dark': (
+        0px 16px 48px 16px rgba(0, 0, 0, 0.08),
+        0px 12px 32px rgba(0, 0, 0, 0.12),
+        0px 8px 16px -8px rgba(0, 0, 0, 0.16),
+      )
+    ),
+
+  // 组件类
+  // 按钮
+  $button: ('font-weight': Regular),
+  // 时间框
+  $date-editor: ('width': 100%),
+  //  card
+  $card: (
+      'border-color': transparent,
+      'border-radius': 0,
+      'padding': 24px 24px 16px
+    ),
+
+  $drawer: ('bg-color': #fff, 'padding-primary': 16px),
+  $checkbox: ('font-weight': Regular),
+  $radio: ('font-weight': Regular),
+  $statistic: ('font-weight': Regular),
+  $link: ('font-weight': Regular),
+  // $fill-color: (
+  //   '': #f0f2f5,
+  //   'light': #e8f3ff,
+  //   'lighter': #fafafa,
+  //   'extra-light': #fafcff,
+  //   'dark': #ebedf0,
+  //   'darker': #e6e8eb,
+  //   'blank': #ffffff
+  // )
+  //$card:(
+//
+ //)
+);
+
+@use 'element-plus/theme-chalk/src/index.scss' as *;

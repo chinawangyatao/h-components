@@ -1,0 +1,19 @@
+.el-form {
+  .el-form-item {
+    .el-form-item__label {
+      color: #86909c;
+    }
+  }
+}
+
+.el-form-item {
+  .el-form-item__content {
+    .el-date-editor {
+      justify-content: space-between;
+      > .el-range-input {
+        max-width: 190px;
+        flex: none;
+      }
+    }
+  }
+}

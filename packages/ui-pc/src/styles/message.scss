@@ -1,0 +1,7 @@
+.el-message{
+  .el-message--info{
+    --el-message-bg-color: #fff;
+    --el-message-border-color: var(--el-color-info-light-8);
+    --el-message-text-color: var(--el-color-info);
+  }
+}

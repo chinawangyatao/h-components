@@ -1,0 +1,94 @@
+/* message-box样式 */
+.el-overlay-message-box {
+  .el-message-box {
+    position: relative;
+    padding-left: 56px;
+    padding-top: 20px;
+    border-radius: 6px;
+    .el-message-box__status {
+      position: absolute;
+      left: 21.5px;
+      top: 20px;
+    }
+    /* 替换图标 */
+    .el-message-box__container {
+      > .el-message-box-icon--warning,
+      > .el-message-box-icon--info,
+      > .el-message-box-icon--success,
+      > .el-message-box-icon--error {
+        > svg {
+          display: none;
+        }
+        &::before {
+          content: '';
+          display: inline-block;
+          width: 24px;
+          height: 24px;
+          background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23ZM10.996 8.50002V6.49611H12.9999V8.50002H10.996ZM12.9999 10L12.9999 17.5H10.9999V10L12.9999 10Z' fill='%23ff7d00'/%3E%3C/svg%3E");
+          background-size: contain;
+          background-repeat: no-repeat;
+        }
+      }
+      > .el-message-box-icon--info {
+        > svg {
+          display: none;
+        }
+        &::before {
+          background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23ZM10.996 8.50002V6.49611H12.9999V8.50002H10.996ZM12.9999 10L12.9999 17.5H10.9999V10L12.9999 10Z' fill='%230052d9'/%3E%3C/svg%3E");
+        }
+      }
+      > .el-message-box-icon--success {
+        > svg {
+          display: none;
+        }
+        &::before {
+          background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23ZM7.49985 10.5858L10.4999 13.5858L16.4999 7.58578L17.9141 8.99999L10.4999 16.4142L6.08564 12L7.49985 10.5858Z' fill='%2300b42a'/%3E%3C/svg%3E");
+        }
+      }
+      > .el-message-box-icon--error {
+        > svg {
+          display: none;
+        }
+        &::before {
+          background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C18.0751 23 23 18.0751 23 12C23 5.92487 18.0751 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23ZM8.81753 7.40346L11.9999 10.5858L15.1815 7.40414L16.5957 8.81835L13.4141 12L16.5957 15.1816L15.1815 16.5958L11.9999 13.4142L8.81753 16.5965L7.40332 15.1823L10.5856 12L7.40332 8.81767L8.81753 7.40346Z' fill='%23f53f3f'/%3E%3C/svg%3E");
+        }
+      }
+    }
+    .el-message-box__header {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1d2129;
+      padding-bottom: 8px;
+      font-family:
+        PingFang SC,
+        PingFang SC-Semibold;
+    }
+    .el-message-box__container {
+      color: #4e5969;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+      font-family:
+        PingFang SC,
+        PingFang SC-Regular;
+    }
+    .el-message-box__close {
+      top: 14px;
+      color: #1d2129;
+      > svg {
+        stroke: #1d2129;
+        stroke-width: 50;
+        //缩小
+        transform: scale(0.9);
+      }
+    }
+    .el-message-box__btns {
+      > .el-button {
+        color: #1d2129;
+      }
+      > .el-button--primary {
+        color: #fff;
+      }
+    }
+  }
+}

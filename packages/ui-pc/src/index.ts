@@ -30,5 +30,8 @@ export * from './composables'
 // 导出工具函数
 export * from './utils'
 
+// 导出 hooks
+export * from "./hooks"
+
 // 默认导出安装方法（支持 app.use() 全量注册）
 export default { install }

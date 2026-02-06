@@ -1,0 +1,22 @@
+//抽屉
+.el-drawer {
+  .el-drawer__header {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 0;
+    box-shadow: 0px 1px 0px 0px #e7e7e7;
+
+    .el-drawer__title {
+      font-size: 16px;
+      color: rgba(0, 0, 0, 0.9);
+      font-weight: bold;
+    }
+  }
+  .el-drawer__body {
+    padding: 24px;
+  }
+  .el-drawer__footer {
+    padding: 12px 16px;
+    box-shadow: 0px -1px 0px 0px #e7e7e7;
+  }
+}
